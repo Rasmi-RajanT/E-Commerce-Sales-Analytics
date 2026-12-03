@@ -1,19 +1,46 @@
-# E-Commerce-Sales-Analytics
+🛒 E-Commerce Sales Analytics (2021–2025)
 
-The E-Commerce Sales Analytics project is an end-to-end data analytics project focused on analyzing five years of e-commerce sales data (2021–2025) 
+End-to-End Data Analytics Project | Excel | Power BI | DAX
 
-The primary objective of this project is to transform raw, unstructured, and messy data into clean, structured, and meaningful insights that support data-driven business decisions.
+📌 Project Overview
+An end-to-end data analytics project focused on analyzing five years of e-commerce sales data (2021–2025). The objective is to transform raw, messy data into meaningful business insights through data cleaning, exploratory data analysis, and interactive Power BI dashboards.
 
-The project covers the complete data analytics process, from data cleaning and transformation to exploratory data analysis and visualization.
 
- In this project, data cleaning was done in Microsoft Excel because the raw data had many problems like  blank rows, wrong date formats, extra spaces and missing values. Imputations are cleared using Find and Replace Function, column head's are not in proper case which are changed using Proper() function. Filters are used to sort columns. Tables are called using Vlookup() function.
+🛠️ Tools & Technologies
+Microsoft Excel: Data cleaning, preprocessing, Find & Replace, PROPER(), VLOOKUP(), and data standardization.
+Power BI: Data visualization, interactive dashboards, slicers, and drill-through functionality.
+DAX: Creation of business KPIs and calculated measures.
 
-  The cleaned Excel data was then imported into Power BI for visualization and dashboard creation. First, the cleaned data was imported using Get Data > Excel,  important DAX measures were created like Total Sales, Total Orders, Total Customers, Average Customer spend, Total Profit etc. After that, five dashboard pages were created. The first page is the Executive summary which shows KPI Cards for  Total Orders, Total Sales and Profit, along with  different Charts and Slicers for Region and Year. Like that Customer Analysis page, Product Analysis page, Regional Analysis page, Insights and Recommendations page and a Drill Through page Connected to Customer Analysis page.
-  
-  The analysis shows that total sales from 2021 to 2025 was 192,398,877.29, but sales trended down by 1.64% in 4 years, dropping from 38,785,263.03 in 2021 to 38,150,612.47 in 2025, with a total drop of 634,650.56, which means sales are slowly declining and not crashing suddenly. Total Profit experienced the longest period of decline between 2021 and 2025. Channel analysis shows that Mobile App had the highest sum, accounting for 39.99% of total net sales, followed by Website, Marketplace and Social Media, which means almost 4 out of 10 rupees come from Mobile App alone. Customer analysis also shows that repeat customers are only around 30% but they give more than 65% of revenue, while many new customers buy once and never return within 90 days.
+🔄 Project Workflow
+Data Cleaning: Removed blank rows, corrected date formats, handled missing values, removed extra spaces, and standardized column headers using Excel.
+Data Transformation: Imported cleaned data into Power BI and created DAX measures such as Total Sales, Total Orders, Total Customers, Total Profit, and Average Customer Spend.
+Dashboard Development: Created five analytical dashboard pages and one customer drill-through page.
 
-  Based on these insights, the first and most urgent recommendation is to stop the profit leak by reducing unnecessary discounts on best-sellers, checking low-profit products and reducing delivery and supplier cost.The second recommendation is to fix the 2025 order drop of 170 orders by sending win-back offers to 2024 customers, giving a return coupon like next order 10% off within 15 days, and starting a loyalty points program. The third recommendation is to invest more in the Mobile App because it gives 39.99% of sales.
-  
-The raw data and the Report file is available in the below Google Drive link
+📊 Dashboard Pages
+Executive Summary: Overall KPIs, sales trends, and interactive slicers.
+Customer Analysis: Customer behavior, repeat purchases, and revenue contribution.
+Product Analysis: Product sales and profitability.
+Regional Analysis: Regional sales performance.
+Insights & Recommendations: Key business findings and strategies.
+Customer Drill-Through: Detailed customer-level analysis.
+
+🔍 Key Business Insights
+Total Sales: 192,398,877.29 across 2021–2025.
+Sales Decline: Sales decreased by 1.64%, from 38,785,263.03 in 2021 to 38,150,612.47 in 2025.
+Profitability: Total Profit experienced a prolonged decline between 2021 and 2025.
+Sales Channels: Mobile App contributed 39.99% of total net sales, making it the leading channel.
+Customer Retention: Repeat customers represent approximately 30% of customers but generate over 65% of revenue.
+Order Performance: 2025 recorded 170 fewer orders.
+
+💡 Business Recommendations
+Improve Profitability: Reduce unnecessary discounts, identify low-margin products, and optimize delivery and supplier costs.
+Increase Customer Retention: Launch win-back campaigns, offer 10% return-purchase coupons, and introduce a loyalty points program.
+Invest in Mobile App: Improve the mobile shopping experience and introduce app-exclusive promotions to strengthen the channel responsible for 39.99% of sales.
+
+🎯 Project Outcome
+This project demonstrates practical skills in data cleaning, data transformation, DAX calculations, interactive dashboard development, data analysis, and translating insights into actionable business recommendations.
+
+📂 Project Files
+📁 Access Raw Dataset , Excel file and Power BI Report – Google Drive
 
 https://drive.google.com/drive/folders/1IwyM-WiUid1NYP2z6t6lRKxhMw96sewc?usp=drive_link
